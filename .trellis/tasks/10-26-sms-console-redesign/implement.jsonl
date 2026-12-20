@@ -1,0 +1,4 @@
+{"file": ".trellis/spec/frontend/sms-inbox.md", "reason": "RPC/state/polling/accessibility contracts; latest task design replaces prior sidebar layout"}
+{"file": ".trellis/spec/backend/sms-inbox.md", "reason": "Preserve real modem dependency, archive and package/config lifecycle"}
+{"file": ".trellis/tasks/10-26-sms-console-redesign/design.md", "reason": "Latest layout and compatibility boundaries and exclusive ownership"}
+{"file": ".trellis/tasks/10-26-sms-console-redesign/prd.md", "reason": "October 26 user revision and observable acceptance criteria"}

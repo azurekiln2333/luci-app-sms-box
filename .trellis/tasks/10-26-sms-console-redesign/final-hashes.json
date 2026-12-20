@@ -1,0 +1,38 @@
+{
+  "htdocs/luci-static/resources/view/sms-inbox.js": {
+    "sha256": "f2c90990dd95a31979baade3be02dfd2a5b5a6d0a972e299fae35da8c38d3299",
+    "bytes": 38983
+  },
+  "htdocs/luci-static/resources/sms-inbox/style.css": {
+    "sha256": "1329b13593b0062c44f39bc5e6b75b0abbd75cb01077774d5c922b435abfb18d",
+    "bytes": 50520
+  },
+  "tests/ui-browser.js": {
+    "sha256": "d83da4728d78d95b0f087f15601de7761896d36aece9b84ee020ca359482e784",
+    "bytes": 24857
+  },
+  "tools/ui-preview/server.js": {
+    "sha256": "7a2a3509b66909900f7f70598d0d11c04fac7177dcd96fb5bf1cd95daf92f7a1",
+    "bytes": 4173
+  },
+  "tools/ui-preview/runtime.js": {
+    "sha256": "c19ebc71298dec67bb574c506ce7c395afddd42c038b5a56dd15aef90827c393",
+    "bytes": 6439
+  },
+  "tools/ui-preview/fixtures.js": {
+    "sha256": "8e9ccf2594c6944a41adddc1d1c78f93ea6f93164da1776b290dcb7ac90afb61",
+    "bytes": 8552
+  },
+  "tools/ui-preview/index.html": {
+    "sha256": "e01d99ad550683e6e74259e0761198f8f071357dea78760ee4928ed5c0b20676",
+    "bytes": 1944
+  },
+  "README.md": {
+    "sha256": "5bc694d85e6d36dbc849195691c16551e99e4f8138a5b9f1c997c449475f4ab0",
+    "bytes": 5287
+  },
+  ".trellis/spec/frontend/sms-inbox.md": {
+    "sha256": "624d7811b526c4af2051a8efbab8aa6e760ead338434308312214822bfa4174b",
+    "bytes": 4681
+  }
+}

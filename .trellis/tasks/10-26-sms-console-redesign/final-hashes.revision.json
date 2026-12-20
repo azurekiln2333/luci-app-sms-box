@@ -1,0 +1,40 @@
+{
+  "package": {
+    "package": "artifacts\\luci-app-sms-inbox_1.0.0-r2_all.ipk",
+    "sha256": "630713a04b9669086ad75a1586b2322c3b2460070812413f7ba993f173e8b5d3",
+    "size": 36292,
+    "control": "Package: luci-app-sms-inbox\nVersion: 1.0.0-r2\nArchitecture: all\nDepends: luci-base, rpcd, wwand, python3, ca-bundle\nLicense: MIT\nSection: luci\nPriority: optional\nInstalled-Size: 128221\nDescription: Persistent SMS inbox with SMTP forwarding\n",
+    "resources": {
+      "www/luci-static/resources/view/sms-inbox.js": {
+        "sha256": "8de7d483b34c700275af4f6dd1231cd4a3911f08e6fe726b20ded695f9e2cb5b",
+        "mtime": 1792990818
+      },
+      "www/luci-static/resources/sms-inbox/style.css": {
+        "sha256": "3b0d0dfde9a273ea071f9baae234a11293fa7614b9a1f59895d2fcdfbb08764e",
+        "mtime": 1792990818
+      },
+      "usr/lib/sms-inbox/opkg_compat.py": {
+        "sha256": "46765844daa47eaee149d2ccf8e687fd5fea11ea05c732349f4536ee45eb1f73",
+        "mtime": 1792990818
+      }
+    },
+    "private_config_mode": "0600",
+    "config_directory_mode": "0700"
+  },
+  "deployed_hashes": {
+    "/etc/sms-inbox/config.json": "6b6a25ca5b31084d418298554d7b758f8b14f5a67b5be1a6f6795262ed525597",
+    "/www/luci-static/resources/view/sms-inbox.js": "8de7d483b34c700275af4f6dd1231cd4a3911f08e6fe726b20ded695f9e2cb5b",
+    "/www/luci-static/resources/sms-inbox/style.css": "3b0d0dfde9a273ea071f9baae234a11293fa7614b9a1f59895d2fcdfbb08764e",
+    "/usr/lib/sms-inbox/opkg_compat.py": "46765844daa47eaee149d2ccf8e687fd5fea11ea05c732349f4536ee45eb1f73"
+  },
+  "browser_resources": [
+    {
+      "url": "/luci-static/resources/view/sms-inbox.js",
+      "sha256": "8de7d483b34c700275af4f6dd1231cd4a3911f08e6fe726b20ded695f9e2cb5b"
+    },
+    {
+      "url": "/luci-static/resources/sms-inbox/style.css",
+      "sha256": "3b0d0dfde9a273ea071f9baae234a11293fa7614b9a1f59895d2fcdfbb08764e"
+    }
+  ]
+}

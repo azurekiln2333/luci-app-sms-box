@@ -1,0 +1,3 @@
+{"file": ".trellis/spec/frontend/sms-inbox.md", "reason": "Native DOM text safety, no sidebars, tabs and draft/polling contracts"}
+{"file": ".trellis/spec/backend/sms-inbox.md", "reason": "Real wwand, stdlib/rpcd/ACL/archive preservation and packaging contracts"}
+{"file": ".trellis/tasks/10-26-sms-send/design.md", "reason": "New modem/send_sms RPC shapes, uncertainty, scope and exclusive ownership"}

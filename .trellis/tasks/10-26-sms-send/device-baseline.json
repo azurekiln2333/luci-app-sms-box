@@ -1,0 +1,14 @@
+{
+  "backup": "/root/sms-inbox-backups/20261026T085100Z-sms-send-r2",
+  "files": 11,
+  "integrity": "ok",
+  "counts": {
+    "total": 34,
+    "unread": 16
+  },
+  "config_sha256": "33358d76fdb9a0dd523047f3048ed834c5d285c1a954a9b3399ad7f6d5dceaa7",
+  "wwand_pids": [
+    3881
+  ],
+  "package": "1.0.0-r2"
+}
