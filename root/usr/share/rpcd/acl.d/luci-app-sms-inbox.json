@@ -1,0 +1,11 @@
+{
+  "luci-app-sms-inbox": {
+    "description": "Read and send SMS, manage disk collection and SMTP forwarding",
+    "read": {
+      "ubus": { "luci.sms": ["status", "messages", "get_settings", "modems"] }
+    },
+    "write": {
+      "ubus": { "luci.sms": ["save_settings", "update", "remove", "sync", "test_smtp", "retry", "send_sms"] }
+    }
+  }
+}

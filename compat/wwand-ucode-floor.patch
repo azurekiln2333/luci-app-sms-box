@@ -1,0 +1,21 @@
+--- a/wwand/Makefile
++++ b/wwand/Makefile
+@@ -162,6 +162,9 @@
+ 	$(TOPDIR)/package/feeds/base/ucode/Makefile \
+ 	$(TOPDIR)/feeds/base/package/utils/ucode/Makefile))
+ UCODE_BUILT:=$(if $(UCODE_MAKEFILE),$(subst -,.,$(shell sed -n 's/^PKG_SOURCE_DATE:=//p' '$(UCODE_MAKEFILE)')))
++# opkg sorts date~commit below date; include the same-date snapshot.
++# APK already sorts its date~commit build above the plain date.
++UCODE_MIN_VERSION:=$(UCODE_BUILT)$(if $(filter y,$(CONFIG_USE_APK)),,~)
+ 
+ # ---------------------------------------------------------------------------
+ # base: daemon + framework + codec/client + shared core. No backend on its own;
+@@ -178,7 +181,7 @@
+   # wwand-private, always version-locked to the ucode side). PROVIDES keeps
+   # configs/upgrades from the era of the separate ucode-mod-wwand-io working.
+   PROVIDES:=ucode-mod-wwand-io
+-  EXTRA_DEPENDS:=$(if $(UCODE_BUILT),ucode (>=$(UCODE_BUILT)))
++  EXTRA_DEPENDS:=$(if $(UCODE_BUILT),ucode (>=$(UCODE_MIN_VERSION)))
+ endef
+ 
+ define Package/wwand/description

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>SMS console · local preview (test data)</title>
+	<style>
+		html, body { margin: 0; padding: 0; }
+		body {
+			background: #f8f9fb;
+			color: #232b3a;
+			font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+		}
+		#view-root { min-height: 100vh; padding: 8px 24px 20px; box-sizing: border-box; }
+		@media (max-width: 600px) { #view-root { padding: 4px 12px 16px; } }
+		.harness-banner {
+			display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center;
+			padding: 6px 14px; font-size: 12px; line-height: 1.5;
+			background: #fff4d6; color: #7a5a12; border-bottom: 1px solid #f0dca4;
+			font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+		}
+		.harness-banner strong { letter-spacing: .5px; }
+		.harness-banner a { color: #3169df; text-decoration: none; }
+		.harness-modal {
+			position: fixed; z-index: 20000; top: 50%; left: 50%; transform: translate(-50%, -50%);
+			max-width: min(420px, calc(100vw - 32px)); width: 100%;
+			background: #fff; border: 1px solid #dce2eb; border-radius: 12px;
+			padding: 20px; box-shadow: 0 12px 40px rgba(35, 43, 58, .18);
+		}
+		.harness-modal-title { margin: 0 0 12px; font-size: 15px; color: #232b3a; }
+	</style>
+</head>
+<body>
+	<div class="harness-banner" id="harness-banner">
+		<strong>LOCAL PREVIEW · 合成测试数据</strong>
+		<span>Real LuCI view JS + CSS, mock <code>luci.sms</code> RPC. No production SMS.</span>
+		<span id="harness-scenario"></span>
+	</div>
+	<div id="view-root"></div>
+	<script>
+		(function() {
+			var query = new URLSearchParams(window.location.search);
+			document.getElementById('harness-scenario').textContent = 'scenario=' + (query.get('scenario') || 'default');
+			if (query.get('banner') === '0') document.getElementById('harness-banner').remove();
+		})();
+	</script>
+	<script src="/harness/fixtures.js"></script>
+	<script src="/harness/runtime.js"></script>
+</body>
+</html>

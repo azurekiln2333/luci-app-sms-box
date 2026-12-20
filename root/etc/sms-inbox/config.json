@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "interval": 5,
+  "data_dir": "/mnt/sda4/sms-inbox",
+  "smtp_enabled": false,
+  "smtp_host": "mail.smtp2go.com",
+  "smtp_port": 443,
+  "smtp_security": "tls",
+  "smtp_username": "",
+  "smtp_password": "",
+  "smtp_from": "",
+  "smtp_to": "",
+  "forward_existing": false,
+  "subject_prefix": "[短信]"
+}

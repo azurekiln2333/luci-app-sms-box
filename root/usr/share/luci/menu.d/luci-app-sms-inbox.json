@@ -1,0 +1,8 @@
+{
+  "admin/services/sms-inbox": {
+    "title": "短信箱",
+    "order": 45,
+    "action": { "type": "view", "path": "sms-inbox" },
+    "depends": { "acl": ["luci-app-sms-inbox"] }
+  }
+}

@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.venv/
+.local/
+artifacts/
+*.sqlite3
+*.sqlite3-*
+*.ipk
+*.ipk.sha256
+*.log
+*.bak
+*.orig
+*.rej
+.DS_Store
+Thumbs.db
+.env
+
+# Agent tool skills/hooks directories (globally mounted; do not track in repo)
+/.agents/
+/.claude/
+/.codex/
+/.cursor/
+/.dsh/
+/.pi/
